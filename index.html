@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manary | Saúde & Movimento · Fisioterapia e Quiropraxia em Salto/SP</title>
+<meta name="description" content="Clínica de fisioterapia ortopédica e quiropraxia no centro de Salto/SP. Avaliação completa e tratamento individual para tratar a causa da dor, não apenas o sintoma.">
+<meta name="theme-color" content="#FAF5EE">
+<meta property="og:title" content="Manary | Saúde & Movimento">
+<meta property="og:description" content="Mais do que tratar, cuidar. Fisioterapia ortopédica e quiropraxia no centro de Salto/SP.">
+<meta property="og:image" content="img/mari-recepcao.jpg">
+<link rel="icon" href="img/icone-dourado.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..600,50..100&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalClinic","name":"Manary | Saúde & Movimento","medicalSpecialty":["Physiotherapy","Chiropractic"],"address":{"@type":"PostalAddress","streetAddress":"Rua 24 de Outubro, 738","addressLocality":"Salto","addressRegion":"SP","addressCountry":"BR"},"sameAs":["https://www.instagram.com/manary_saude/"]}
+</script>
+<style>
+:root{
+  --creme:#FAF5EE; --areia:#F1E8DB; --areia-2:#E7D9C5; --branco:#FFFDF9;
+  --dourado:#B98F52; --dourado-txt:#86632F; --marrom:#3B2820; --marrom-2:#5A4236; --texto:#3B2820; --suave:#6B574B;
+  --sombra:0 1px 2px rgba(59,40,32,.05),0 12px 32px -12px rgba(59,40,32,.18);
+  --raio:22px; --fs:19px;
+  --serif:"Fraunces",Georgia,serif; --sans:"Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:var(--fs);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{font-family:var(--sans);color:var(--texto);background:var(--creme);line-height:1.7;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--dourado);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,100% - 2.4rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;font-variation-settings:"SOFT" 100;line-height:1.15;letter-spacing:-.01em;color:var(--marrom)}
+h1{font-size:clamp(2.3rem,5.4vw,4rem)}
+h2{font-size:clamp(1.9rem,3.8vw,2.8rem)}
+h3{font-size:1.3rem;font-weight:500}
+h1 em,h2 em{font-style:italic;color:var(--dourado-txt);font-weight:300}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--dourado-txt);margin-bottom:1rem}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.lead{font-size:1.12rem;color:var(--suave);max-width:36em}
+section{padding:clamp(4.5rem,9vw,7.5rem) 0}
+.skip{position:absolute;left:-999px;top:0;background:var(--marrom);color:#fff;padding:.8rem 1.2rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.9rem 1.6rem;border-radius:999px;font:700 1rem/1.2 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,background .25s,box-shadow .25s,color .25s}
+.btn-primario{background:var(--marrom);color:var(--creme);box-shadow:0 10px 24px -10px rgba(59,40,32,.55)}
+.btn-primario:hover{background:#2c1d17;transform:translateY(-2px)}
+.btn-linha{border-color:var(--marrom);color:var(--marrom);background:transparent}
+.btn-linha:hover{background:var(--marrom);color:var(--creme)}
+.btn svg{width:22px;height:22px;flex:none}
+
+/* header */
+header.topo{position:sticky;top:0;z-index:50;background:rgba(250,245,238,.88);backdrop-filter:saturate(1.3) blur(12px);-webkit-backdrop-filter:saturate(1.3) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.topo.rolou{border-bottom-color:var(--areia-2)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:84px}
+.marca img{height:50px;width:auto}
+nav.menu{display:flex;gap:1.8rem;font-size:.92rem;font-weight:600}
+nav.menu a{text-decoration:none;color:var(--marrom-2);padding:.4rem 0;border-bottom:2px solid transparent}
+nav.menu a:hover{border-bottom-color:var(--dourado)}
+.topo-acoes{display:flex;align-items:center;gap:.7rem}
+.fonte{display:flex;border:1.5px solid var(--areia-2);border-radius:999px;overflow:hidden;background:var(--branco)}
+.fonte button{border:0;background:none;font:700 .9rem var(--sans);color:var(--marrom);width:46px;height:46px;cursor:pointer}
+.fonte button+button{border-left:1.5px solid var(--areia-2)}
+.fonte button:hover{background:var(--areia)}
+.topo .btn{min-height:48px;padding:.6rem 1.2rem;font-size:.92rem}
+.menu-btn{display:none}
+
+/* hero */
+.hero{padding:clamp(2.5rem,6vw,5rem) 0 clamp(4rem,8vw,6.5rem);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero h1{margin-bottom:1.4rem}
+.hero .lead{margin-bottom:2.2rem}
+.hero-acoes{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.hero-info{display:flex;flex-wrap:wrap;gap:1.4rem 2.2rem;margin-top:2.6rem;padding-top:1.8rem;border-top:1px solid var(--areia-2);font-size:.95rem;color:var(--suave)}
+.hero-info b{display:block;color:var(--marrom);font-family:var(--serif);font-weight:500;font-size:1.15rem}
+.hero-foto{position:relative}
+.hero-foto .moldura{border-radius:240px 240px var(--raio) var(--raio);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sombra)}
+.hero-foto .moldura img{width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.hero-selo{position:absolute;left:-1.6rem;bottom:2.2rem;background:var(--branco);border-radius:18px;padding:1rem 1.2rem;box-shadow:var(--sombra);display:flex;gap:.9rem;align-items:center;max-width:280px}
+.hero-selo img{width:42px}
+.hero-selo p{font-size:.88rem;line-height:1.4;color:var(--suave)}
+.hero-selo strong{display:block;color:var(--marrom);font-size:.95rem}
+.hero::before{content:"";position:absolute;right:-12vw;top:-10vw;width:48vw;height:48vw;border-radius:50%;background:radial-gradient(circle,var(--areia) 0%,transparent 70%);z-index:-1}
+
+/* faixa */
+.faixa{background:var(--marrom);color:var(--creme);padding:1.6rem 0}
+.faixa ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem;font-size:.98rem}
+.faixa li{display:flex;align-items:center;gap:.7rem}
+.faixa li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--dourado)}
+
+/* ajuda / cards */
+.cab{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem;align-items:end;margin-bottom:3rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{background:var(--branco);border:1px solid var(--areia-2);border-radius:var(--raio);padding:1.9rem 1.7rem;transition:transform .35s ease,box-shadow .35s}
+.card:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.card .ic{width:52px;height:52px;border-radius:14px;background:var(--areia);display:grid;place-items:center;margin-bottom:1.2rem;color:var(--dourado-txt)}
+.card .ic svg{width:28px;height:28px}
+.card h3{margin-bottom:.5rem}
+.card p{color:var(--suave);font-size:.98rem}
+
+/* serviços */
+.servicos{background:var(--areia)}
+.serv-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.serv{background:var(--branco);border-radius:var(--raio);padding:2.4rem;display:flex;flex-direction:column;gap:.9rem}
+.serv .num{font-family:var(--serif);color:var(--dourado);font-size:1rem;letter-spacing:.1em}
+.serv h3{font-size:1.6rem}
+.serv p{color:var(--suave)}
+.serv ul{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.4rem}
+.serv li{font-size:.85rem;font-weight:600;background:var(--creme);border:1px solid var(--areia-2);border-radius:999px;padding:.3rem .85rem;color:var(--marrom-2)}
+
+/* abordagem */
+.abordagem .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.abordagem figure{border-radius:var(--raio);overflow:hidden;aspect-ratio:4/5;box-shadow:var(--sombra)}
+.abordagem figure img{width:100%;height:100%;object-fit:cover;object-position:30% center}
+.citacao{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2rem);line-height:1.3;color:var(--marrom);font-weight:300;font-style:italic;border-left:3px solid var(--dourado);padding-left:1.4rem;margin:1.6rem 0 2rem}
+.sabia{background:var(--areia);border-radius:var(--raio);padding:1.5rem 1.6rem;margin-top:1.8rem}
+.sabia strong{font-family:var(--serif);font-weight:500;font-size:1.15rem;display:block;margin-bottom:.3rem}
+.sabia p{color:var(--suave);font-size:.98rem}
+
+/* passos */
+.passos-lista{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;counter-reset:p;margin-top:3rem}
+.passo{position:relative;padding-top:1.6rem;border-top:2px solid var(--areia-2)}
+.passo::before{counter-increment:p;content:counter(p,decimal-leading-zero);position:absolute;top:-1.05rem;left:0;background:var(--creme);padding-right:.8rem;font-family:var(--serif);font-size:1.3rem;color:var(--dourado-txt)}
+.passo h3{margin-bottom:.5rem;font-size:1.2rem}
+.passo p{color:var(--suave);font-size:.96rem}
+
+/* triagem */
+.triagem{background:var(--marrom);color:var(--creme);position:relative;overflow:hidden}
+.triagem::after{content:"";position:absolute;right:-80px;bottom:-60px;width:380px;height:420px;background:url(img/icone-claro.png) center/contain no-repeat;opacity:.05;pointer-events:none}
+.triagem .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+.triagem h2{color:var(--creme)}
+.triagem h2 em{color:#D8B57A}
+.triagem .eyebrow{color:#D8B57A}
+.triagem .lead{color:#E3D6C6}
+.garantias{list-style:none;margin-top:2rem;display:grid;gap:.9rem}
+.garantias li{display:flex;gap:.8rem;align-items:flex-start;color:#E3D6C6}
+.garantias svg{flex:none;width:24px;height:24px;color:#D8B57A;margin-top:.2rem}
+.form-caixa{background:var(--creme);color:var(--texto);border-radius:28px;padding:clamp(1.6rem,3.5vw,2.6rem);box-shadow:0 30px 60px -30px rgba(0,0,0,.5);position:relative;z-index:1}
+.progresso{display:flex;align-items:center;gap:1rem;margin-bottom:1.6rem}
+.progresso .barra{flex:1;height:8px;background:var(--areia-2);border-radius:99px;overflow:hidden}
+.progresso .barra i{display:block;height:100%;width:25%;background:var(--dourado);border-radius:99px;transition:width .5s ease}
+.progresso span{font-weight:700;font-size:.92rem;color:var(--suave);white-space:nowrap}
+.etapa{display:none;border:0}
+.etapa.ativa{display:block;animation:entra .45s ease}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.etapa legend{font-family:var(--serif);font-size:1.6rem;line-height:1.25;color:var(--marrom);margin-bottom:.4rem}
+.etapa .dica{color:var(--suave);font-size:.95rem;margin-bottom:1.3rem}
+.opcoes{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.opcoes.uma{grid-template-columns:1fr}
+.opcao{position:relative}
+.opcao input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.opcao label{display:flex;align-items:center;gap:.9rem;min-height:68px;padding:.9rem 1.1rem;background:var(--branco);border:2px solid var(--areia-2);border-radius:16px;font-weight:600;font-size:1rem;line-height:1.3;cursor:pointer;transition:border-color .2s,background .2s}
+.opcao label .bola{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--areia-2);display:grid;place-items:center;transition:.2s}
+.opcao label small{display:block;font-weight:400;color:var(--suave);font-size:.85rem;margin-top:.15rem}
+.opcao input:hover+label{border-color:var(--dourado)}
+.opcao input:checked+label{border-color:var(--marrom);background:#FFF8EC}
+.opcao input:checked+label .bola{background:var(--marrom);border-color:var(--marrom);box-shadow:inset 0 0 0 5px #FFF8EC}
+.opcao input:focus-visible+label{outline:3px solid var(--dourado);outline-offset:2px}
+.campo{display:flex;flex-direction:column;gap:.4rem;margin-bottom:1.1rem}
+.campo label{font-weight:700;font-size:1rem}
+.campo input,.campo textarea{font:400 1.05rem var(--sans);color:var(--texto);background:var(--branco);border:2px solid var(--areia-2);border-radius:14px;padding:.9rem 1rem;min-height:58px;width:100%}
+.campo textarea{min-height:100px;resize:vertical}
+.campo input:focus,.campo textarea:focus{outline:none;border-color:var(--dourado)}
+.campo .erro{color:#A03A2A;font-size:.9rem;font-weight:600;display:none}
+.campo.invalido input{border-color:#A03A2A}
+.campo.invalido .erro{display:block}
+.nav-form{display:flex;justify-content:space-between;gap:1rem;margin-top:1.8rem}
+.nav-form .btn{flex:1}
+.nav-form .voltar{flex:0 0 auto}
+.aviso-urg{margin-top:1.3rem;font-size:.86rem;color:var(--suave);display:flex;gap:.6rem;align-items:flex-start}
+.aviso-urg svg{flex:none;width:20px;height:20px;color:var(--dourado-txt);margin-top:.15rem}
+.resumo{background:var(--branco);border:1px solid var(--areia-2);border-radius:18px;padding:1.3rem 1.4rem;margin:1rem 0 .4rem}
+.resumo .indica{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--dourado-txt)}
+.resumo h4{font-family:var(--serif);font-weight:500;font-size:1.4rem;color:var(--marrom);margin:.2rem 0 .5rem}
+.resumo p{color:var(--suave);font-size:.95rem}
+.resumo dl{display:grid;grid-template-columns:auto 1fr;gap:.3rem 1rem;margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--areia-2);font-size:.95rem}
+.resumo dt{color:var(--suave)}
+.resumo dd{font-weight:600}
+
+/* espaço */
+.espaco-grid{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:auto auto;gap:1.3rem;margin-top:3rem}
+.espaco-grid figure{border-radius:var(--raio);overflow:hidden;position:relative}
+.espaco-grid figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.espaco-grid figure:hover img{transform:scale(1.03)}
+.espaco-grid .grande{grid-row:span 2;aspect-ratio:auto}
+.espaco-grid figcaption{position:absolute;left:1rem;bottom:1rem;background:rgba(250,245,238,.92);padding:.45rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600}
+
+/* sobre */
+.sobre{background:var(--areia)}
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.sobre figure{border-radius:var(--raio) var(--raio) 200px var(--raio);overflow:hidden;aspect-ratio:1/1;box-shadow:var(--sombra)}
+.sobre figure img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
+.sobre .assin{font-family:var(--serif);font-size:1.5rem;color:var(--marrom);margin-top:1.6rem}
+.sobre .assin small{display:block;font-family:var(--sans);font-size:.88rem;color:var(--suave);letter-spacing:.02em}
+.sobre p+p{margin-top:1rem}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(2rem,6vw,6rem)}
+details{border-bottom:1px solid var(--areia-2)}
+details summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.35rem 0;font-weight:700;font-size:1.05rem}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-family:var(--serif);font-size:1.8rem;font-weight:300;color:var(--dourado-txt);transition:transform .3s;line-height:1}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--suave);padding-bottom:1.4rem;max-width:40em}
+
+/* local */
+.local .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:2rem;align-items:stretch}
+.local-info{background:var(--branco);border:1px solid var(--areia-2);border-radius:var(--raio);padding:2.4rem}
+.local-info dl{margin:1.6rem 0 2rem;display:grid;gap:1.2rem}
+.local-info dt{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--dourado-txt)}
+.local-info dd{font-size:1.05rem}
+.mapa{border-radius:var(--raio);overflow:hidden;min-height:380px;border:1px solid var(--areia-2)}
+.mapa iframe{width:100%;height:100%;border:0;min-height:380px}
+
+/* rodapé */
+footer{background:var(--marrom);color:#E3D6C6;padding:4rem 0 2rem;font-size:.95rem}
+footer .grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:2.5rem;padding-bottom:2.5rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer .logo-rod{height:70px;width:auto;margin-bottom:1.1rem}
+footer h4{font-family:var(--serif);font-weight:500;font-size:1.15rem;color:var(--creme);margin-bottom:.8rem}
+footer a{text-decoration:none}
+footer a:hover{text-decoration:underline}
+footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:1.6rem;font-size:.85rem;color:#BFAE9C}
+
+/* whatsapp flutuante */
+.flutuante{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;display:flex;align-items:center;gap:.6rem;background:#1F7A4D;color:#fff;text-decoration:none;font-weight:700;padding:.85rem 1.2rem .85rem 1rem;border-radius:999px;box-shadow:0 14px 30px -10px rgba(0,0,0,.4);transition:transform .25s}
+.flutuante:hover{transform:translateY(-3px)}
+.flutuante svg{width:26px;height:26px}
+
+/* revelar */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.vis{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+@media (max-width:1020px){
+  nav.menu{display:none}
+  .menu-btn{display:inline-flex;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--areia-2);background:var(--branco);align-items:center;justify-content:center;cursor:pointer}
+  nav.menu.aberto{display:flex;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:0;background:var(--creme);border-bottom:1px solid var(--areia-2);padding:.6rem 1.2rem 1.2rem}
+  nav.menu.aberto a{padding:1rem 0;border-bottom:1px solid var(--areia-2);font-size:1.05rem}
+  .hero .wrap,.abordagem .wrap,.triagem .wrap,.sobre .wrap,.faq .wrap,.local .wrap,.cab{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr 1fr}
+  .passos-lista{grid-template-columns:1fr 1fr;row-gap:2.6rem}
+  footer .grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  :root{--fs:18px}
+  .topo .wrap{height:74px}
+  .marca img{height:42px}
+  .topo .btn{display:none}
+  nav.menu.aberto{top:74px}
+  .hero-foto{order:-1}
+  .hero-foto .moldura{aspect-ratio:1/1;border-radius:180px 180px var(--raio) var(--raio)}
+  .hero-selo{left:.8rem;bottom:.8rem}
+  .cards,.serv-grid,.opcoes,.passos-lista{grid-template-columns:1fr}
+  .espaco-grid{grid-template-columns:1fr}
+  .espaco-grid .grande{grid-row:auto}
+  .serv{padding:1.8rem}
+  footer .grid{grid-template-columns:1fr}
+  .flutuante span{display:none}
+  .flutuante{padding:1rem}
+  .faixa ul{flex-direction:column}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Manary Saúde e Movimento, voltar ao início"><img src="img/logo-marrom.png" alt="Manary Saúde & Movimento"></a>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <a href="#como-ajudamos">Como ajudamos</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#abordagem">Nossa forma de cuidar</a>
+      <a href="#espaco">O espaço</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#onde">Onde estamos</a>
+    </nav>
+    <div class="topo-acoes">
+      <div class="fonte" role="group" aria-label="Tamanho do texto">
+        <button type="button" id="fonteMenos" aria-label="Diminuir o texto">A−</button>
+        <button type="button" id="fonteMais" aria-label="Aumentar o texto">A+</button>
+      </div>
+      <a class="btn btn-primario" href="#agendar">Agendar avaliação</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Fisioterapia & Quiropraxia · Salto/SP</span>
+      <h1 class="rv d1">Mais do que tratar, <em>cuidar</em>. Mais do que movimentar, <em>transformar vidas.</em></h1>
+      <p class="lead rv d2">Na Manary, cada pessoa é avaliada com calma e atenção. Investigamos a causa da sua dor para montar um tratamento feito para você, no seu ritmo.</p>
+      <div class="hero-acoes rv d3">
+        <a class="btn btn-primario" href="#agendar">
+          Quero agendar minha avaliação
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-linha" href="#como-ajudamos">Ver como ajudamos</a>
+      </div>
+      <div class="hero-info rv d3">
+        <div><b>Atendimento individual</b>Com hora marcada</div>
+        <div><b>Centro de Salto</b>Rua 24 de Outubro, 738</div>
+        <div><b>Avaliação completa</b>Antes de qualquer tratamento</div>
+      </div>
+    </div>
+    <div class="hero-foto rv d2">
+      <div class="moldura"><img src="img/mari-recepcao.jpg" alt="A fisioterapeuta Mari Freitas na recepção da clínica Manary, com o logo da clínica ao fundo" width="1080" height="1440" fetchpriority="high"></div>
+      <div class="hero-selo">
+        <img src="img/icone-dourado.png" alt="" width="42" height="46">
+        <p><strong>Trate a causa,</strong>não apenas o sintoma.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="faixa" aria-label="Destaques">
+  <div class="wrap">
+    <ul>
+      <li>Fisioterapia ortopédica</li>
+      <li>Quiropraxia</li>
+      <li>Plano de tratamento individual</li>
+      <li>Ambiente acolhedor e acessível</li>
+    </ul>
+  </div>
+</div>
+
+<section id="como-ajudamos">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <span class="eyebrow rv">Como podemos te ajudar</span>
+        <h2 class="rv d1">Dor não precisa fazer parte <em>da sua rotina.</em></h2>
+      </div>
+      <p class="lead rv d2">Se você se identifica com alguma destas situações, uma avaliação de fisioterapia pode ser o primeiro passo para voltar a se movimentar com tranquilidade.</p>
+    </div>
+    <div class="cards">
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M9 5h6M8.5 9h7M9 13h6M8.5 17h7"/></svg></div>
+        <h3>Dor nas costas e na coluna</h3>
+        <p>Lombar, hérnia de disco, ciático, aquela dor que aparece ao levantar ou ao ficar muito tempo sentado.</p>
+      </article>
+      <article class="card rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="6" r="3"/><path d="M5 20c0-4 3-7 7-7s7 3 7 7M8 13l-3-2M16 13l3-2"/></svg></div>
+        <h3>Pescoço e ombros</h3>
+        <p>Tensão, travamentos, dor que irradia para o braço ou dificuldade para levantar o braço.</p>
+      </article>
+      <article class="card rv d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M10 3v7l-2 5 2 6M14 3v7l2 5-2 6"/><circle cx="12" cy="12" r="1.6"/></svg></div>
+        <h3>Joelho, quadril e pés</h3>
+        <p>Dores ao caminhar, subir escadas ou levantar da cadeira, desgastes e lesões do dia a dia.</p>
+      </article>
+      <article class="card rv">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 12h4l2-5 4 10 2-5h4"/></svg></div>
+        <h3>Recuperação após cirurgia ou lesão</h3>
+        <p>Retomar força, movimento e confiança com acompanhamento próximo em cada etapa.</p>
+      </article>
+      <article class="card rv d1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="12" cy="4.5" r="2"/><path d="M12 7v6l-3 7M12 13l3 7M8 10h8"/></svg></div>
+        <h3>Mobilidade e equilíbrio</h3>
+        <p>Para quem sente o corpo mais rígido, tem medo de cair ou quer manter a independência por mais tempo.</p>
+      </article>
+      <article class="card rv d2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div>
+        <h3>Prevenção e bem-estar</h3>
+        <p>Cuidar antes da dor aparecer: postura, movimento e qualidade de vida para todas as idades.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="servicos" id="tratamentos">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <span class="eyebrow rv">Tratamentos</span>
+        <h2 class="rv d1">Cuidado especializado, <em>com as mãos e com a escuta.</em></h2>
+      </div>
+      <p class="lead rv d2">Os tratamentos são combinados de acordo com a sua avaliação. Nada de protocolo pronto: o plano é pensado para a sua história e para os seus objetivos.</p>
+    </div>
+    <div class="serv-grid">
+      <article class="serv rv">
+        <span class="num">01</span>
+        <h3>Fisioterapia ortopédica</h3>
+        <p>Tratamento de dores e lesões dos músculos, articulações e coluna. Une terapia manual e exercícios orientados para aliviar a dor e devolver o movimento com segurança.</p>
+        <ul><li>Coluna</li><li>Hérnia de disco</li><li>Ombro e joelho</li><li>Pós-operatório</li><li>Lesões esportivas</li></ul>
+      </article>
+      <article class="serv rv d1">
+        <span class="num">02</span>
+        <h3>Quiropraxia</h3>
+        <p>Técnicas manuais precisas para melhorar a mobilidade das articulações e da coluna, sempre indicadas após avaliação e com total respeito ao seu conforto.</p>
+        <ul><li>Travamentos</li><li>Tensão muscular</li><li>Dor no pescoço</li><li>Postura</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="abordagem" id="abordagem">
+  <div class="wrap">
+    <figure class="rv"><img src="img/mari-sorrindo.jpg" alt="Mari Freitas sorrindo na recepção da Manary" loading="lazy" width="1080" height="720"></figure>
+    <div>
+      <span class="eyebrow rv">Nossa forma de cuidar</span>
+      <h2 class="rv d1">Não tratamos só o que aparece no exame. <em>Tratamos você como um todo.</em></h2>
+      <p class="citacao rv d2">“Trate a causa, não apenas o sintoma.”</p>
+      <p class="rv d2">O exame de imagem é importante, mas ele conta só uma parte da história. Por isso, a primeira consulta é uma conversa e uma avaliação completas: entendemos sua rotina, seus sintomas, o que piora e o que alivia a dor.</p>
+      <div class="sabia rv d3">
+        <strong>Você sabia?</strong>
+        <p>Ter uma hérnia de disco não significa, necessariamente, sentir dor. Por isso o resultado da ressonância precisa ser analisado junto com os seus sintomas e a avaliação clínica.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="como-funciona" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow rv">Como funciona</span>
+    <h2 class="rv d1">Simples, do primeiro contato <em>à alta.</em></h2>
+    <div class="passos-lista">
+      <div class="passo rv"><h3>Você entra em contato</h3><p>Pelo formulário abaixo ou pelo WhatsApp. Respondemos e combinamos o melhor horário.</p></div>
+      <div class="passo rv d1"><h3>Avaliação completa</h3><p>Conversa sem pressa, testes de movimento e análise dos seus exames, se você tiver.</p></div>
+      <div class="passo rv d2"><h3>Plano feito para você</h3><p>Explicamos o que está acontecendo, em palavras simples, e quais são os próximos passos.</p></div>
+      <div class="passo rv d3"><h3>Acompanhamento</h3><p>Sessões com evolução registrada e orientações para você continuar se cuidando em casa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="triagem" id="agendar">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Agende sua avaliação</span>
+      <h2 class="rv d1">Conte o que está sentindo. <em>A gente te orienta.</em></h2>
+      <p class="lead rv d2">São só 4 perguntas rápidas. No final, sua mensagem já sai pronta para o WhatsApp da clínica. Se preferir, um familiar pode preencher por você.</p>
+      <ul class="garantias rv d3">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Sem cadastro e sem compromisso</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Botões grandes e letras ajustáveis no topo da página (A+)</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Você escolhe se prefere mensagem ou ligação</li>
+      </ul>
+    </div>
+
+    <div class="form-caixa rv d1">
+      <div class="progresso" aria-hidden="true"><div class="barra"><i id="barra"></i></div><span id="passoTxt">Passo 1 de 4</span></div>
+      <form id="triagem" novalidate>
+        <fieldset class="etapa ativa" data-etapa="1">
+          <legend>Para quem é o atendimento?</legend>
+          <p class="dica">Escolha uma opção.</p>
+          <div class="opcoes">
+            <div class="opcao"><input type="radio" name="quem" id="q1" value="Para mim"><label for="q1"><span class="bola"></span>Para mim</label></div>
+            <div class="opcao"><input type="radio" name="quem" id="q2" value="Para um familiar"><label for="q2"><span class="bola"></span>Para um familiar<small>pai, mãe, avós, filhos…</small></label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="2">
+          <legend>O que mais está incomodando?</legend>
+          <p class="dica">Escolha a opção mais parecida. Não precisa ser exato.</p>
+          <div class="opcoes">
+            <div class="opcao"><input type="radio" name="queixa" id="c1" value="Dor nas costas ou na coluna"><label for="c1"><span class="bola"></span>Dor nas costas ou na coluna</label></div>
+            <div class="opcao"><input type="radio" name="queixa" id="c2" value="Dor no pescoço ou nos ombros"><label for="c2"><span class="bola"></span>Dor no pescoço ou nos ombros</label></div>
+            <div class="opcao"><input type="radio" name="queixa" id="c3" value="Dor no joelho, quadril ou pés"><label for="c3"><span class="bola"></span>Dor no joelho, quadril ou pés</label></div>
+            <div class="opcao"><input type="radio" name="queixa" id="c4" value="Recuperação após cirurgia ou lesão"><label for="c4"><span class="bola"></span>Recuperação após cirurgia ou lesão</label></div>
+            <div class="opcao"><input type="radio" name="queixa" id="c5" value="Dificuldade para se movimentar ou medo de cair"><label for="c5"><span class="bola"></span>Dificuldade para se movimentar ou medo de cair</label></div>
+            <div class="opcao"><input type="radio" name="queixa" id="c6" value="Prevenção ou outro motivo"><label for="c6"><span class="bola"></span>Prevenção ou outro motivo</label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="3">
+          <legend>Há quanto tempo isso acontece?</legend>
+          <p class="dica">Isso ajuda a preparar a sua avaliação.</p>
+          <div class="opcoes uma">
+            <div class="opcao"><input type="radio" name="tempo" id="t1" value="Começou há poucos dias"><label for="t1"><span class="bola"></span>Começou há poucos dias</label></div>
+            <div class="opcao"><input type="radio" name="tempo" id="t2" value="Algumas semanas"><label for="t2"><span class="bola"></span>Algumas semanas</label></div>
+            <div class="opcao"><input type="radio" name="tempo" id="t3" value="Mais de 3 meses"><label for="t3"><span class="bola"></span>Mais de 3 meses</label></div>
+            <div class="opcao"><input type="radio" name="tempo" id="t4" value="Não sei dizer"><label for="t4"><span class="bola"></span>Não sei dizer</label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="etapa" data-etapa="4">
+          <legend>Como podemos falar com você?</legend>
+          <p class="dica">Usamos estes dados só para retornar o seu contato.</p>
+          <div class="campo" id="campoNome">
+            <label for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Ex.: Maria Aparecida">
+            <span class="erro">Escreva seu nome para continuar.</span>
+          </div>
+          <div class="campo">
+            <label for="obs">Quer contar mais alguma coisa? <span style="font-weight:400;color:var(--suave)">(opcional)</span></label>
+            <textarea id="obs" name="obs" placeholder="Ex.: tenho uma ressonância recente, prefiro horário depois do almoço…"></textarea>
+          </div>
+          <p style="font-weight:700;margin-bottom:.6rem">Melhor período</p>
+          <div class="opcoes" style="grid-template-columns:repeat(3,1fr)">
+            <div class="opcao"><input type="radio" name="periodo" id="p1" value="Manhã" checked><label for="p1"><span class="bola"></span>Manhã</label></div>
+            <div class="opcao"><input type="radio" name="periodo" id="p2" value="Tarde"><label for="p2"><span class="bola"></span>Tarde</label></div>
+            <div class="opcao"><input type="radio" name="periodo" id="p3" value="Noite"><label for="p3"><span class="bola"></span>Noite</label></div>
+          </div>
+        </fieldset>
+
+        <div class="etapa" data-etapa="5" aria-live="polite">
+          <p class="indica" style="font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--dourado-txt)">Tudo certo!</p>
+          <div class="resumo">
+            <span class="indica">Indicação para você</span>
+            <h4 id="indicacao">Avaliação de fisioterapia ortopédica</h4>
+            <p id="indicacaoTxt"></p>
+            <dl id="resumoLista"></dl>
+          </div>
+          <a class="btn btn-primario" id="enviarWpp" href="#" target="_blank" rel="noopener" style="width:100%;margin-top:1rem;background:#1F7A4D">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1.9.4 1.8 1 2.6 1.1 1.6 2.4 2.9 4.1 3.7 1.6.7 2.2.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>
+            Enviar pelo WhatsApp
+          </a>
+          <button type="button" class="btn btn-linha" id="recomecar" style="width:100%;margin-top:.8rem">Corrigir respostas</button>
+        </div>
+
+        <div class="nav-form" id="navForm">
+          <button type="button" class="btn btn-linha voltar" id="voltar" hidden>Voltar</button>
+          <button type="button" class="btn btn-primario" id="avancar">Continuar</button>
+        </div>
+        <p class="aviso-urg"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v5M12 16.5v.5"/></svg>Em caso de dor muito forte e repentina, perda de força, formigamento intenso ou queda com batida na cabeça, procure um pronto atendimento ou ligue 192 (SAMU).</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="espaco">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <span class="eyebrow rv">O espaço</span>
+        <h2 class="rv d1">Um lugar pensado <em>para você se sentir bem.</em></h2>
+      </div>
+      <p class="lead rv d2">Cada detalhe da clínica foi preparado com carinho: ambiente claro, tranquilo e confortável, no coração do centro de Salto.</p>
+    </div>
+    <div class="espaco-grid">
+      <figure class="grande rv"><img src="img/recepcao-logo.jpg" alt="Recepção da Manary com bancada de mármore e o logo da clínica na parede" loading="lazy"><figcaption>Recepção</figcaption></figure>
+      <figure class="rv d1" style="aspect-ratio:3/2"><img src="img/bancada.jpg" alt="Detalhe da recepção da clínica, com bancada de mármore e painel de madeira" loading="lazy"><figcaption>Ambiente acolhedor</figcaption></figure>
+      <figure class="rv d2" style="aspect-ratio:3/2"><img src="img/mural.jpg" alt="Mural de recados de carinho deixado pelos convidados na inauguração da Manary" loading="lazy"><figcaption>Inauguração · out/2026</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sobre" id="quem-cuida">
+  <div class="wrap">
+    <figure class="rv"><img src="img/mari-retrato.jpg" alt="Retrato da fisioterapeuta Mari Freitas sorrindo na clínica" loading="lazy"></figure>
+    <div>
+      <span class="eyebrow rv">Quem cuida de você</span>
+      <h2 class="rv d1">Dra. Mari Freitas</h2>
+      <p class="rv d2" style="margin-top:1.2rem">Fisioterapeuta com atuação em ortopedia e quiropraxia. A Manary nasceu de um sonho antigo: criar um lugar onde cada pessoa fosse recebida com tempo, escuta e cuidado de verdade.</p>
+      <p class="rv d2">“Cada passo até aqui foi guiado pelo desejo de fazer a diferença na vida de cada pessoa que passar por nossas portas.”</p>
+      <p class="assin rv d3">Mari Freitas<small>Fisioterapeuta · CREFITO-3 nº a confirmar</small></p>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="duvidas">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Dúvidas frequentes</span>
+      <h2 class="rv d1">Perguntas que <em>sempre ouvimos.</em></h2>
+      <p class="lead rv d2" style="margin-top:1rem">Não encontrou sua dúvida? Fale com a gente pelo WhatsApp.</p>
+    </div>
+    <div class="rv d1">
+      <details><summary>Preciso de pedido médico para começar?</summary><p>Não é obrigatório. O fisioterapeuta pode fazer a avaliação diretamente. Se você tiver exames ou relatórios médicos, traga no dia: eles ajudam a entender melhor o seu caso.</p></details>
+      <details><summary>Como é a primeira consulta?</summary><p>É uma avaliação com calma: conversamos sobre seus sintomas e sua rotina, fazemos testes de movimento e explicamos o que está acontecendo. Ao final, você sai sabendo qual é o plano de tratamento.</p></details>
+      <details><summary>O que devo levar e vestir?</summary><p>Use roupas confortáveis, que permitam movimentar braços e pernas. Leve seus exames recentes (ressonância, raio-x, laudos) e a lista de medicamentos que usa.</p></details>
+      <details><summary>A clínica atende idosos?</summary><p>Sim. O atendimento é individual e respeita o ritmo de cada pessoa. Um familiar pode acompanhar a consulta, se preferir.</p></details>
+      <details><summary>Vocês atendem convênio?</summary><p>Fale com a gente pelo WhatsApp para saber sobre formas de pagamento e emissão de recibo para reembolso do seu plano.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="local" id="onde" style="padding-top:0">
+  <div class="wrap">
+    <div class="local-info rv">
+      <span class="eyebrow">Onde estamos</span>
+      <h2>Venha nos <em>conhecer.</em></h2>
+      <dl>
+        <div><dt>Endereço</dt><dd>Rua 24 de Outubro, 738 · Centro<br>Salto/SP</dd></div>
+        <div><dt>Atendimento</dt><dd>Com hora marcada</dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/manary_saude/" target="_blank" rel="noopener">@manary_saude</a></dd></div>
+      </dl>
+      <a class="btn btn-primario" href="https://www.google.com/maps/search/?api=1&query=Rua+24+de+Outubro,+738,+Centro,+Salto+SP" target="_blank" rel="noopener">Como chegar</a>
+    </div>
+    <div class="mapa rv d1">
+      <iframe title="Mapa da Manary Saúde e Movimento, Rua 24 de Outubro 738, Salto" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Rua+24+de+Outubro,+738,+Centro,+Salto+-+SP&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <img class="logo-rod" src="img/logo-claro.png" alt="Manary Saúde & Movimento">
+        <p>Mais do que tratar, cuidar.<br>Mais do que movimentar, transformar vidas.</p>
+      </div>
+      <div>
+        <h4>Visite</h4>
+        <p>Rua 24 de Outubro, 738<br>Centro · Salto/SP</p>
+      </div>
+      <div>
+        <h4>Fale com a gente</h4>
+        <p><a href="#agendar">Agendar avaliação</a><br><a href="https://www.instagram.com/manary_saude/" target="_blank" rel="noopener">Instagram @manary_saude</a></p>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Manary Saúde & Movimento · Responsável técnica: Dra. Mari Freitas, CREFITO-3 nº a confirmar</span>
+      <span>Site por <a href="#" style="text-decoration:underline">Studio Gasperi</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="flutuante" id="wppFlutuante" href="#" target="_blank" rel="noopener" aria-label="Falar com a Manary pelo WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.7-.3-1.4-.7-2-1.3-.5-.5-1-1.1-1.3-1.7-.1-.2 0-.4.1-.5l.4-.4.2-.4v-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.6.6-.9 1.4-.9 2.2.1.9.4 1.8 1 2.6 1.1 1.6 2.4 2.9 4.1 3.7 1.6.7 2.2.7 3 .6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.3-.2z"/></svg>
+  <span>Fale conosco</span>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+// Número do WhatsApp da clínica (somente dígitos, com 55 + DDD). Vazio = o WhatsApp pede para escolher o contato.
+const WHATS = '';
+const wa = txt => 'https://wa.me/' + WHATS + '?text=' + encodeURIComponent(txt);
+document.getElementById('wppFlutuante').href = wa('Olá! Vim pelo site da Manary e gostaria de mais informações.');
+
+// Rolagem suave
+const reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+let lenis = null;
+if (window.Lenis && !reduz) {
+  lenis = new Lenis({ duration: 1.15, easing: t => Math.min(1, 1.001 - Math.pow(2, -10 * t)), smoothWheel: true });
+  const raf = t => { lenis.raf(t); requestAnimationFrame(raf); };
+  requestAnimationFrame(raf);
+}
+const irPara = alvo => {
+  const off = -(document.getElementById('topo').offsetHeight + 8);
+  if (lenis) lenis.scrollTo(alvo, { offset: off });
+  else window.scrollTo({ top: alvo.getBoundingClientRect().top + scrollY + off, behavior: reduz ? 'auto' : 'smooth' });
+};
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+  const id = a.getAttribute('href');
+  if (id.length < 2) return;
+  const alvo = document.querySelector(id);
+  if (!alvo) return;
+  e.preventDefault(); irPara(alvo);
+  menu.classList.remove('aberto'); menuBtn.setAttribute('aria-expanded', 'false');
+}));
+
+// Cabeçalho e menu
+const topo = document.getElementById('topo');
+addEventListener('scroll', () => topo.classList.toggle('rolou', scrollY > 10), { passive: true });
+const menu = document.getElementById('menu'), menuBtn = document.getElementById('menuBtn');
+menuBtn.addEventListener('click', () => { const ab = menu.classList.toggle('aberto'); menuBtn.setAttribute('aria-expanded', ab); });
+
+// Tamanho do texto (fica salvo)
+const tamanhos = [18, 19, 21, 23, 25];
+let iF = +(localStorage.getItem('manaryFonte') ?? (innerWidth < 680 ? 0 : 1));
+const aplicaFonte = () => { document.documentElement.style.setProperty('--fs', tamanhos[iF] + 'px'); localStorage.setItem('manaryFonte', iF); };
+if (localStorage.getItem('manaryFonte') !== null) aplicaFonte();
+document.getElementById('fonteMais').onclick = () => { iF = Math.min(tamanhos.length - 1, iF + 1); aplicaFonte(); };
+document.getElementById('fonteMenos').onclick = () => { iF = Math.max(0, iF - 1); aplicaFonte(); };
+
+// Revelar ao rolar
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('vis'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+// Formulário em etapas
+const form = document.getElementById('triagem');
+const etapas = [...form.querySelectorAll('.etapa')];
+const btnAv = document.getElementById('avancar'), btnVo = document.getElementById('voltar'), nav = document.getElementById('navForm');
+const barra = document.getElementById('barra'), passoTxt = document.getElementById('passoTxt');
+let atual = 1;
+const indicacoes = {
+  'Dor nas costas ou na coluna': ['Avaliação de fisioterapia ortopédica', 'Vamos investigar a origem da dor na coluna e, se indicado, combinar fisioterapia e quiropraxia.'],
+  'Dor no pescoço ou nos ombros': ['Avaliação de fisioterapia ortopédica', 'Avaliamos a postura, a mobilidade do pescoço e dos ombros e o que pode estar causando a dor.'],
+  'Dor no joelho, quadril ou pés': ['Avaliação de fisioterapia ortopédica', 'Analisamos sua forma de caminhar, a força e a mobilidade para aliviar a dor com segurança.'],
+  'Recuperação após cirurgia ou lesão': ['Reabilitação com fisioterapia', 'Se tiver, traga o relatório da cirurgia ou os exames. Montamos a reabilitação etapa por etapa.'],
+  'Dificuldade para se movimentar ou medo de cair': ['Avaliação de mobilidade e equilíbrio', 'Um plano gentil para ganhar firmeza, confiança e independência no dia a dia.'],
+  'Prevenção ou outro motivo': ['Avaliação de fisioterapia', 'Na conversa inicial entendemos o seu objetivo e indicamos o melhor caminho.']
+};
+const valor = n => (form.querySelector(`input[name="${n}"]:checked`) || {}).value;
+function mostra(n) {
+  atual = n;
+  etapas.forEach(e => e.classList.toggle('ativa', +e.dataset.etapa === n));
+  barra.style.width = Math.min(n, 4) * 25 + '%';
+  passoTxt.textContent = n <= 4 ? `Passo ${n} de 4` : 'Pronto!';
+  btnVo.hidden = n === 1;
+  nav.style.display = n === 5 ? 'none' : 'flex';
+  btnAv.textContent = n === 4 ? 'Ver resumo' : 'Continuar';
+  btnAv.disabled = false;
+  const leg = etapas[n - 1].querySelector('legend, .indica');
+  if (leg) { leg.setAttribute('tabindex', '-1'); leg.focus({ preventScroll: true }); }
+}
+function valida() {
+  if (atual === 1 && !valor('quem')) return alerta('Escolha para quem é o atendimento.');
+  if (atual === 2 && !valor('queixa')) return alerta('Escolha a opção mais parecida com o que você sente.');
+  if (atual === 3 && !valor('tempo')) return alerta('Escolha há quanto tempo isso acontece.');
+  if (atual === 4) {
+    const c = document.getElementById('campoNome'), ok = form.nome.value.trim().length > 1;
+    c.classList.toggle('invalido', !ok);
+    if (!ok) { form.nome.focus(); return false; }
+  }
+  return true;
+}
+function alerta(msg) {
+  let a = etapas[atual - 1].querySelector('.erro-op');
+  if (!a) { a = document.createElement('p'); a.className = 'erro-op'; a.setAttribute('role', 'alert'); a.style.cssText = 'color:#A03A2A;font-weight:700;margin-top:1rem'; etapas[atual - 1].appendChild(a); }
+  a.textContent = msg; return false;
+}
+form.addEventListener('change', e => {
+  const a = etapas[atual - 1].querySelector('.erro-op'); if (a) a.textContent = '';
+  // avança sozinho ao escolher nas etapas 1 a 3
+  if (e.target.type === 'radio' && atual <= 3) setTimeout(() => valida() && mostra(atual + 1), 350);
+});
+form.nome.addEventListener('input', () => document.getElementById('campoNome').classList.remove('invalido'));
+btnAv.addEventListener('click', () => { if (!valida()) return; if (atual === 4) montaResumo(); mostra(atual + 1); });
+btnVo.addEventListener('click', () => mostra(Math.max(1, atual - 1)));
+document.getElementById('recomecar').addEventListener('click', () => mostra(1));
+form.addEventListener('submit', e => e.preventDefault());
+
+function montaResumo() {
+  const q = valor('queixa'), [titulo, txt] = indicacoes[q];
+  document.getElementById('indicacao').textContent = titulo;
+  document.getElementById('indicacaoTxt').textContent = txt;
+  const nome = form.nome.value.trim(), obs = form.obs.value.trim();
+  const dados = [['Nome', nome], ['Para', valor('quem')], ['Queixa', q], ['Há quanto tempo', valor('tempo')], ['Período', valor('periodo')]];
+  if (obs) dados.push(['Observação', obs]);
+  document.getElementById('resumoLista').innerHTML = '';
+  dados.forEach(([k, v]) => { const dt = document.createElement('dt'), dd = document.createElement('dd'); dt.textContent = k; dd.textContent = v; document.getElementById('resumoLista').append(dt, dd); });
+  const msg = `Olá, Manary! Meu nome é ${nome} e gostaria de agendar uma avaliação.\n\n` +
+    `• Atendimento: ${valor('quem').toLowerCase()}\n• O que sinto: ${q}\n• Há quanto tempo: ${valor('tempo')}\n• Melhor período: ${valor('periodo')}` +
+    (obs ? `\n• Observação: ${obs}` : '') + `\n\n(Enviado pelo site)`;
+  document.getElementById('enviarWpp').href = wa(msg);
+}
+</script>
+</body>
+</html>
