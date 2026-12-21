@@ -34,7 +34,7 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--dourado);outline-offset:3px;border-radius:6px}
 .wrap{width:min(1180px,100% - 2.4rem);margin-inline:auto}
 h1,h2,h3{font-family:var(--serif);font-weight:400;font-variation-settings:"SOFT" 100;line-height:1.15;letter-spacing:-.01em;color:var(--marrom)}
-h1{font-size:clamp(2.3rem,5.4vw,4rem)}
+h1{font-size:clamp(2.6rem,6vw,4.6rem)}
 h2{font-size:clamp(1.9rem,3.8vw,2.8rem)}
 h3{font-size:1.3rem;font-weight:500}
 h1 em,h2 em{font-style:italic;color:var(--dourado-txt);font-weight:300}
@@ -46,7 +46,7 @@ section{padding:clamp(4.5rem,9vw,7.5rem) 0}
 .skip:focus{left:1rem;top:1rem}
 
 /* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.9rem 1.6rem;border-radius:999px;font:700 1rem/1.2 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,background .25s,box-shadow .25s,color .25s}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;padding:.9rem 1.6rem;border-radius:999px;font:700 1rem/1.2 var(--sans);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .25s ease,background .25s,box-shadow .25s,color .25s}
 .btn-primario{background:var(--marrom);color:var(--creme);box-shadow:0 10px 24px -10px rgba(59,40,32,.55)}
 .btn-primario:hover{background:#2c1d17;transform:translateY(-2px)}
 .btn-linha{border-color:var(--marrom);color:var(--marrom);background:transparent}
@@ -58,7 +58,7 @@ header.topo{position:sticky;top:0;z-index:50;background:rgba(250,245,238,.88);ba
 header.topo.rolou{border-bottom-color:var(--areia-2)}
 .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:84px}
 .marca img{height:50px;width:auto}
-nav.menu{display:flex;gap:1.8rem;font-size:.92rem;font-weight:600}
+nav.menu{display:flex;gap:1.5rem;font-size:.9rem;font-weight:600;white-space:nowrap}
 nav.menu a{text-decoration:none;color:var(--marrom-2);padding:.4rem 0;border-bottom:2px solid transparent}
 nav.menu a:hover{border-bottom-color:var(--dourado)}
 .topo-acoes{display:flex;align-items:center;gap:.7rem}
@@ -237,8 +237,13 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 
-@media (max-width:1020px){
+@media (max-width:1180px){
   nav.menu{display:none}
+  .menu-btn{display:inline-flex;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--areia-2);background:var(--branco);align-items:center;justify-content:center;cursor:pointer}
+  nav.menu.aberto{display:flex;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:0;background:var(--creme);border-bottom:1px solid var(--areia-2);padding:.6rem 1.2rem 1.2rem}
+  nav.menu.aberto a{padding:1rem 0;border-bottom:1px solid var(--areia-2);font-size:1.05rem}
+}
+@media (max-width:1020px){
   .menu-btn{display:inline-flex;width:48px;height:48px;border-radius:50%;border:1.5px solid var(--areia-2);background:var(--branco);align-items:center;justify-content:center;cursor:pointer}
   nav.menu.aberto{display:flex;position:absolute;top:84px;left:0;right:0;flex-direction:column;gap:0;background:var(--creme);border-bottom:1px solid var(--areia-2);padding:.6rem 1.2rem 1.2rem}
   nav.menu.aberto a{padding:1rem 0;border-bottom:1px solid var(--areia-2);font-size:1.05rem}
@@ -276,10 +281,10 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;
     <nav class="menu" id="menu" aria-label="Menu principal">
       <a href="#como-ajudamos">Como ajudamos</a>
       <a href="#tratamentos">Tratamentos</a>
-      <a href="#abordagem">Nossa forma de cuidar</a>
-      <a href="#espaco">O espaço</a>
+      <a href="#abordagem">Abordagem</a>
+      <a href="#espaco">Espaço</a>
       <a href="#duvidas">Dúvidas</a>
-      <a href="#onde">Onde estamos</a>
+      <a href="#onde">Contato</a>
     </nav>
     <div class="topo-acoes">
       <div class="fonte" role="group" aria-label="Tamanho do texto">
@@ -300,8 +305,8 @@ footer .base{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;
   <div class="wrap">
     <div>
       <span class="eyebrow rv">Fisioterapia & Quiropraxia · Salto/SP</span>
-      <h1 class="rv d1">Mais do que tratar, <em>cuidar</em>. Mais do que movimentar, <em>transformar vidas.</em></h1>
-      <p class="lead rv d2">Na Manary, cada pessoa é avaliada com calma e atenção. Investigamos a causa da sua dor para montar um tratamento feito para você, no seu ritmo.</p>
+      <h1 class="rv d1">Mais do que tratar, <em>cuidar.</em></h1>
+      <p class="lead rv d2">Fisioterapia ortopédica e quiropraxia no centro de Salto. Na Manary, cada pessoa é avaliada com calma e atenção. Investigamos a causa da sua dor para montar um tratamento feito para você, no seu ritmo.</p>
       <div class="hero-acoes rv d3">
         <a class="btn btn-primario" href="#agendar">
           Quero agendar minha avaliação
